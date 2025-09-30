@@ -1,0 +1,3 @@
+DEFERRED_EXEC_ENABLE = yes
+LTO_ENABLE = yes
+CONVERT_TO = liatris
